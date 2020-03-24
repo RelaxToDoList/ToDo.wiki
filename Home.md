@@ -22,7 +22,12 @@
 ***
 Приложение будет считывать данные из базы данных MySQL в формате CSV (Comma-Seperated Values - Текстовый формат предназначенный для представления табличных данных)
 UML - https://media.githubusercontent.com/media/RelaxToDoList/ToDo/master/doc/images/UML.jpg.
-Data Base table - https://github.com/RelaxToDoList/ToDo/blob/master/doc/docum/Skhema_BD_TooDoo.accdb
+DataBase table - https://github.com/RelaxToDoList/ToDo/blob/master/doc/docum/Skhema_BD_TooDoo.accdb
+***
+Приложение будет написано на языке Python и будет использован фреймворк PyQt
+
+
+
 
 
 
