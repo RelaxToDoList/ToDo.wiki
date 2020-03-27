@@ -20,12 +20,13 @@
 Приложение будет написано для ОС Windows и Linux и будет выполняться в отдельном окне как в интерактивном, так и фоновом режиме. Интерфейс: Меню приветствия  - https://media.githubusercontent.com/media/RelaxToDoList/ToDo/master/doc/images/2%20Welcome.jpg. Главное меню - https://media.githubusercontent.com/media/RelaxToDoList/ToDo/master/doc/images/3%20Home%20page.jpg. Меню Настройки – в них пользователь может менять цвет приложения, изменение имени пользователя, возможность менять аватарку https://media.githubusercontent.com/media/RelaxToDoList/ToDo/master/doc/images/3.1%20Setting's%20page.jpg. Создание/удаление/редактирование задач – пользователь может создавать/удалять/редактировать задачи. Статистика – здесь пользователь может посмотреть статистику выполненных и проваленных задач https://media.githubusercontent.com/media/RelaxToDoList/ToDo/master/doc/images/3.2%20statistic.jpg. 
 ## База данных
 ***
-Приложение будет считывать данные из базы данных SQLite в формате CSV (Comma-Seperated Values - Текстовый формат предназначенный для представления табличных данных)Строка таблицы соответствует строке текста, которая содержит одно или несколько полей, разделенных запятыми.
+База данных SQLite будет хранить данные в UTF-8. Набор вызовов API состоит из вызовов, которые получают UTF-8(sqlite3_XXX).
 
 UML - https://media.githubusercontent.com/media/RelaxToDoList/ToDo/master/doc/images/UML.jpg.
 DataBase table - https://github.com/RelaxToDoList/ToDo/blob/master/doc/docum/DB%20.accdb (Открывать с помощью Microsoft Access)
 
-DataBase скриншоты с файла: Схема - https://media.githubusercontent.com/media/RelaxToDoList/ToDo/master/doc/docum/scheme.jpg.
+DataBase скриншоты с файла: Схема - 
+https://github.com/RelaxToDoList/ToDo/blob/master/doc/docum/scheme.jpg
 https://media.githubusercontent.com/media/RelaxToDoList/ToDo/master/doc/docum/scheme2.jpg.
 https://media.githubusercontent.com/media/RelaxToDoList/ToDo/master/doc/docum/scheme3.jpg.
 ***
