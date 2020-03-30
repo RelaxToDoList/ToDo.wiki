@@ -26,9 +26,7 @@ UML - https://media.githubusercontent.com/media/RelaxToDoList/ToDo/master/doc/im
 DataBase table - https://github.com/RelaxToDoList/ToDo/blob/master/doc/docum/DB%20.accdb (Открывать с помощью Microsoft Access)
 
 DataBase скриншоты с файла: Схема - 
-https://github.com/RelaxToDoList/ToDo/blob/master/doc/docum/scheme.jpg
-https://media.githubusercontent.com/media/RelaxToDoList/ToDo/master/doc/docum/scheme2.jpg.
-https://media.githubusercontent.com/media/RelaxToDoList/ToDo/master/doc/docum/scheme3.jpg.
+https://media.githubusercontent.com/media/RelaxToDoList/ToDo/master/doc/docum/scheme.jpg
 ***
 Приложение будет написано на языке Python и будет использован фреймворк PyQt
 
