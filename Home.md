@@ -29,6 +29,7 @@ DataBase скриншоты с файла: Схема -
 https://media.githubusercontent.com/media/RelaxToDoList/ToDo/master/doc/docum/scheme.jpg
 ***
 Приложение будет написано на языке Python и будет использован фреймворк PyQt
+
 Иконки для приложения будут нарисованы в Adobe Illustrator(2019)
 
 
